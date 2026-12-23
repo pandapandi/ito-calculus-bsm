@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/*.csv
+data/*.xlsx
+.pytest_cache/
+.vscode/
+.streamlit/secrets.toml
